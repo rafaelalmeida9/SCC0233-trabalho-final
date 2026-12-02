@@ -1,0 +1,13 @@
+# Versões em que o notebook Deteccao_Anomalias_HTTP_SRBH2020.ipynb foi executado (Python 3.10).
+# Instalação: pip install -r requirements.txt
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+seaborn==0.13.2
+tensorflow==2.22.0
+ipython==8.39.0
+
+# Para abrir e executar o notebook (qualquer versão recente):
+# jupyterlab

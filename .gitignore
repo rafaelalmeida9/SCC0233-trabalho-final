@@ -1,0 +1,5 @@
+# Base de dados (cerca de 436 MB, acima do limite do GitHub). Baixar conforme o README.
+data_capec_multilabel.csv
+
+.ipynb_checkpoints/
+__pycache__/
